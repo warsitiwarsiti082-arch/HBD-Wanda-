@@ -1,0 +1,31 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #fff0f5;
+  color: #57263c;
+  font-family: Arial, sans-serif;
+}
+
+main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 24px;
+}
+
+h1 {
+  font-size: 36px;
+  color: #e75480;
+  margin-bottom: 16px;
+}
+
+p {
+  font-size: 20px;
+}
